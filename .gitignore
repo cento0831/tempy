@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Audio files (do not commit media)
+*.mp3
+*.wav
+*.ogg
